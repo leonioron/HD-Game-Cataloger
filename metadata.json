@@ -1,0 +1,6 @@
+{
+  "name": "Organizador e Listador de Jogos HD",
+  "description": "Ferramenta para escanear, analisar e listar jogos, updates e DLCs organizados em pastas no HD externo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
